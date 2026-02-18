@@ -1,0 +1,5 @@
+{
+  "name": "NIST TRUST: Sender Verification Assessment",
+  "description": "A high-fidelity cybersecurity assessment focusing on the 'S' (Sender Verification) principle within the NIST TRUST framework.",
+  "requestFramePermissions": []
+}
